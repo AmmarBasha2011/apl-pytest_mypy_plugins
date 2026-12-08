@@ -1,0 +1,20 @@
+{
+  "name": "pytest_mypy_plugins",
+  "package": "pytest-mypy-plugins",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_mypy_plugins — مكتبة pytest_mypy_plugins للغة APL للغة APL",
+  "description": "مكتبة pytest_mypy_plugins للغة APL. كلمات عربية للغة APL تلف حزمة pytest_mypy_plugins.",
+  "entry": "pytest_mypy_plugins_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-mypy-plugins"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_mypy_plugins"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_mypy_plugins"
+}
