@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pytest_mypy_plugins للغة APL
 
 مكتبة pytest_mypy_plugins للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_mypy_plugins`.
